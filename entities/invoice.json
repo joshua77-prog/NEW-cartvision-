@@ -1,0 +1,76 @@
+{
+  "name": "Invoice",
+  "type": "object",
+  "properties": {
+    "invoice_number": {
+      "type": "string",
+      "description": "Unique invoice number"
+    },
+    "trolley_id": {
+      "type": "string",
+      "description": "Associated trolley ID"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Email of the customer"
+    },
+    "items": {
+      "type": "array",
+      "description": "List of purchased items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_name": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          },
+          "price": {
+            "type": "number"
+          },
+          "total": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "subtotal": {
+      "type": "number",
+      "description": "Subtotal amount"
+    },
+    "tax": {
+      "type": "number",
+      "description": "Tax amount"
+    },
+    "total_amount": {
+      "type": "number",
+      "description": "Total amount to pay"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "UPI",
+        "Card",
+        "Cash"
+      ],
+      "description": "Selected payment method"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "completed",
+        "failed"
+      ],
+      "default": "pending",
+      "description": "Payment status"
+    }
+  },
+  "required": [
+    "trolley_id",
+    "user_email",
+    "total_amount",
+    "payment_method"
+  ]
+}

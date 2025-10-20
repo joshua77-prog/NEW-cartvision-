@@ -1,0 +1,23 @@
+{
+  "name": "cartvision-ai-base44",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3002",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "framer-motion": "^12.23.24",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.3",
+    "next": "^14.2.33",
+    "qrcode.react": "^4.2.0",
+    "react": "18.3.1",
+    "react-chartjs-2": "^5.3.0",
+    "react-dom": "18.3.1",
+    "react-hot-toast": "^2.6.0",
+    "xlsx": "^0.18.5"
+  }
+}

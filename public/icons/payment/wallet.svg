@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#66F0E0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#40E0D0"/>
+    </radialGradient>
+    <filter id="innerShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset dx="0" dy="1"/>
+      <feGaussianBlur stdDeviation="1.5" result="offset-blur"/>
+      <feComposite operator="out" in="SourceGraphic" in2="offset-blur" result="inverse"/>
+      <feFlood flood-color="#000" flood-opacity="0.15" result="color"/>
+      <feComposite operator="in" in2="inverse" in="color" result="shadow"/>
+      <feComposite operator="over" in="shadow" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <!-- squircle container -->
+  <rect x="6" y="6" width="52" height="52" rx="16" fill="url(#g)" filter="url(#innerShadow)"/>
+  <!-- wallet glyph -->
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 26h20a6 6 0 0 1 6 6v4a6 6 0 0 1-6 6H18a4 4 0 0 1-4-4V30a4 4 0 0 1 4-4z"/>
+    <path d="M38 30h6a4 4 0 0 1 4 4v0a4 4 0 0 1-4 4h-6"/>
+    <circle cx="41" cy="34" r="1.8" fill="#fff" stroke="none"/>
+  </g>
+</svg>

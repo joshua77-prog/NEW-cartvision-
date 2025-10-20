@@ -1,0 +1,28 @@
+{
+  "name": "Trolley",
+  "type": "object",
+  "properties": {
+    "trolley_id": {
+      "type": "string",
+      "description": "Unique trolley identifier"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user using this trolley"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "checkout",
+        "completed"
+      ],
+      "default": "active",
+      "description": "Current status of the trolley"
+    }
+  },
+  "required": [
+    "trolley_id",
+    "user_email"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "CartItem",
+  "type": "object",
+  "properties": {
+    "trolley_id": {
+      "type": "string",
+      "description": "ID of the trolley this item belongs to"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Name of the product"
+    },
+    "product_code": {
+      "type": "string",
+      "description": "Product barcode or SKU"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price of single unit"
+    },
+    "quantity": {
+      "type": "integer",
+      "default": 1,
+      "description": "Quantity of items"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Product image URL"
+    }
+  },
+  "required": [
+    "trolley_id",
+    "product_name",
+    "price"
+  ]
+}
