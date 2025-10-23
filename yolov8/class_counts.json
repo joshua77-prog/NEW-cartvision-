@@ -1,0 +1,569 @@
+[
+  {
+    "id": 27,
+    "name": "Satsumas",
+    "train": 70,
+    "val": 5,
+    "test": 68
+  },
+  {
+    "id": 4,
+    "name": "Royal-Gala",
+    "train": 65,
+    "val": 5,
+    "test": 64
+  },
+  {
+    "id": 1,
+    "name": "Granny-Smith",
+    "train": 59,
+    "val": 6,
+    "test": 58
+  },
+  {
+    "id": 2,
+    "name": "Pink-Lady",
+    "train": 59,
+    "val": 5,
+    "test": 59
+  },
+  {
+    "id": 16,
+    "name": "Orange",
+    "train": 57,
+    "val": 5,
+    "test": 56
+  },
+  {
+    "id": 3,
+    "name": "Red-Delicious",
+    "train": 50,
+    "val": 0,
+    "test": 50
+  },
+  {
+    "id": 14,
+    "name": "Watermelon",
+    "train": 46,
+    "val": 5,
+    "test": 46
+  },
+  {
+    "id": 78,
+    "name": "Regular-Tomato",
+    "train": 50,
+    "val": 0,
+    "test": 47
+  },
+  {
+    "id": 0,
+    "name": "Golden-Delicious",
+    "train": 45,
+    "val": 6,
+    "test": 45
+  },
+  {
+    "id": 7,
+    "name": "Kiwi",
+    "train": 46,
+    "val": 5,
+    "test": 45
+  },
+  {
+    "id": 6,
+    "name": "Banana",
+    "train": 45,
+    "val": 6,
+    "test": 44
+  },
+  {
+    "id": 21,
+    "name": "Conference",
+    "train": 45,
+    "val": 5,
+    "test": 44
+  },
+  {
+    "id": 79,
+    "name": "Vine-Tomato",
+    "train": 43,
+    "val": 5,
+    "test": 43
+  },
+  {
+    "id": 62,
+    "name": "Carrots",
+    "train": 43,
+    "val": 5,
+    "test": 42
+  },
+  {
+    "id": 8,
+    "name": "Lemon",
+    "train": 42,
+    "val": 5,
+    "test": 41
+  },
+  {
+    "id": 5,
+    "name": "Avocado",
+    "train": 41,
+    "val": 5,
+    "test": 40
+  },
+  {
+    "id": 11,
+    "name": "Cantaloupe",
+    "train": 39,
+    "val": 6,
+    "test": 39
+  },
+  {
+    "id": 55,
+    "name": "Arla-Natural-Yoghurt",
+    "train": 42,
+    "val": 0,
+    "test": 41
+  },
+  {
+    "id": 67,
+    "name": "Brown-Cap-Mushroom",
+    "train": 39,
+    "val": 5,
+    "test": 39
+  },
+  {
+    "id": 68,
+    "name": "Yellow-Onion",
+    "train": 38,
+    "val": 5,
+    "test": 37
+  },
+  {
+    "id": 19,
+    "name": "Peach",
+    "train": 37,
+    "val": 5,
+    "test": 36
+  },
+  {
+    "id": 13,
+    "name": "Honeydew-Melon",
+    "train": 36,
+    "val": 4,
+    "test": 36
+  },
+  {
+    "id": 20,
+    "name": "Anjou",
+    "train": 41,
+    "val": 0,
+    "test": 35
+  },
+  {
+    "id": 42,
+    "name": "Garant-Ecological-Medium-Fat-Milk",
+    "train": 35,
+    "val": 6,
+    "test": 35
+  },
+  {
+    "id": 26,
+    "name": "Red-Grapefruit",
+    "train": 34,
+    "val": 5,
+    "test": 34
+  },
+  {
+    "id": 40,
+    "name": "Arla-Medium-Fat-Milk",
+    "train": 34,
+    "val": 4,
+    "test": 34
+  },
+  {
+    "id": 71,
+    "name": "Red-Bell-Pepper",
+    "train": 34,
+    "val": 5,
+    "test": 33
+  },
+  {
+    "id": 15,
+    "name": "Nectarine",
+    "train": 36,
+    "val": 0,
+    "test": 35
+  },
+  {
+    "id": 12,
+    "name": "Galia-Melon",
+    "train": 33,
+    "val": 5,
+    "test": 32
+  },
+  {
+    "id": 57,
+    "name": "Yoggi-Strawberry-Yoghurt",
+    "train": 32,
+    "val": 5,
+    "test": 32
+  },
+  {
+    "id": 29,
+    "name": "Bravo-Orange-Juice",
+    "train": 32,
+    "val": 5,
+    "test": 31
+  },
+  {
+    "id": 44,
+    "name": "Oatly-Natural-Oatghurt",
+    "train": 33,
+    "val": 5,
+    "test": 30
+  },
+  {
+    "id": 45,
+    "name": "Oatly-Oat-Milk",
+    "train": 32,
+    "val": 5,
+    "test": 31
+  },
+  {
+    "id": 56,
+    "name": "Valio-Vanilla-Yoghurt",
+    "train": 32,
+    "val": 5,
+    "test": 31
+  },
+  {
+    "id": 9,
+    "name": "Lime",
+    "train": 31,
+    "val": 5,
+    "test": 30
+  },
+  {
+    "id": 10,
+    "name": "Mango",
+    "train": 32,
+    "val": 3,
+    "test": 31
+  },
+  {
+    "id": 41,
+    "name": "Arla-Standard-Milk",
+    "train": 30,
+    "val": 5,
+    "test": 30
+  },
+  {
+    "id": 80,
+    "name": "Zucchini",
+    "train": 30,
+    "val": 5,
+    "test": 29
+  },
+  {
+    "id": 38,
+    "name": "Arla-Ecological-Medium-Fat-Milk",
+    "train": 29,
+    "val": 5,
+    "test": 29
+  },
+  {
+    "id": 49,
+    "name": "Alpro-Blueberry-Soyghurt",
+    "train": 28,
+    "val": 5,
+    "test": 28
+  },
+  {
+    "id": 53,
+    "name": "Arla-Mild-Vanilla-Yoghurt",
+    "train": 29,
+    "val": 5,
+    "test": 27
+  },
+  {
+    "id": 75,
+    "name": "Sweet-Potato",
+    "train": 29,
+    "val": 5,
+    "test": 27
+  },
+  {
+    "id": 18,
+    "name": "Passion-Fruit",
+    "train": 28,
+    "val": 5,
+    "test": 27
+  },
+  {
+    "id": 52,
+    "name": "Alpro-Shelf-Soy-Milk",
+    "train": 30,
+    "val": 0,
+    "test": 30
+  },
+  {
+    "id": 63,
+    "name": "Cucumber",
+    "train": 28,
+    "val": 5,
+    "test": 27
+  },
+  {
+    "id": 22,
+    "name": "Kaiser",
+    "train": 30,
+    "val": 0,
+    "test": 29
+  },
+  {
+    "id": 34,
+    "name": "Tropicana-Apple-Juice",
+    "train": 31,
+    "val": 0,
+    "test": 28
+  },
+  {
+    "id": 51,
+    "name": "Alpro-Fresh-Soy-Milk",
+    "train": 30,
+    "val": 0,
+    "test": 28
+  },
+  {
+    "id": 70,
+    "name": "Orange-Bell-Pepper",
+    "train": 26,
+    "val": 5,
+    "test": 26
+  },
+  {
+    "id": 72,
+    "name": "Yellow-Bell-Pepper",
+    "train": 26,
+    "val": 5,
+    "test": 26
+  },
+  {
+    "id": 23,
+    "name": "Pineapple",
+    "train": 26,
+    "val": 5,
+    "test": 25
+  },
+  {
+    "id": 25,
+    "name": "Pomegranate",
+    "train": 26,
+    "val": 5,
+    "test": 25
+  },
+  {
+    "id": 74,
+    "name": "Solid-Potato",
+    "train": 28,
+    "val": 0,
+    "test": 27
+  },
+  {
+    "id": 28,
+    "name": "Bravo-Apple-Juice",
+    "train": 25,
+    "val": 4,
+    "test": 23
+  },
+  {
+    "id": 46,
+    "name": "Arla-Ecological-Sour-Cream",
+    "train": 29,
+    "val": 0,
+    "test": 23
+  },
+  {
+    "id": 39,
+    "name": "Arla-Lactose-Medium-Fat-Milk",
+    "train": 26,
+    "val": 0,
+    "test": 25
+  },
+  {
+    "id": 69,
+    "name": "Green-Bell-Pepper",
+    "train": 26,
+    "val": 0,
+    "test": 25
+  },
+  {
+    "id": 31,
+    "name": "God-Morgon-Orange-Juice",
+    "train": 23,
+    "val": 5,
+    "test": 22
+  },
+  {
+    "id": 36,
+    "name": "Tropicana-Juice-Smooth",
+    "train": 26,
+    "val": 0,
+    "test": 24
+  },
+  {
+    "id": 64,
+    "name": "Garlic",
+    "train": 25,
+    "val": 0,
+    "test": 25
+  },
+  {
+    "id": 48,
+    "name": "Arla-Sour-Milk",
+    "train": 30,
+    "val": 0,
+    "test": 19
+  },
+  {
+    "id": 54,
+    "name": "Arla-Natural-Mild-Low-Fat-Yoghurt",
+    "train": 26,
+    "val": 0,
+    "test": 23
+  },
+  {
+    "id": 60,
+    "name": "Aubergine",
+    "train": 22,
+    "val": 4,
+    "test": 22
+  },
+  {
+    "id": 66,
+    "name": "Leek",
+    "train": 23,
+    "val": 4,
+    "test": 21
+  },
+  {
+    "id": 50,
+    "name": "Alpro-Vanilla-Soyghurt",
+    "train": 23,
+    "val": 5,
+    "test": 19
+  },
+  {
+    "id": 77,
+    "name": "Beef-Tomato",
+    "train": 34,
+    "val": 3,
+    "test": 10
+  },
+  {
+    "id": 32,
+    "name": "God-Morgon-Orange-Red-Grapefruit-Juice",
+    "train": 20,
+    "val": 6,
+    "test": 19
+  },
+  {
+    "id": 43,
+    "name": "Garant-Ecological-Standard-Milk",
+    "train": 28,
+    "val": 6,
+    "test": 11
+  },
+  {
+    "id": 24,
+    "name": "Plum",
+    "train": 22,
+    "val": 0,
+    "test": 22
+  },
+  {
+    "id": 33,
+    "name": "God-Morgon-Red-Grapefruit-Juice",
+    "train": 26,
+    "val": 4,
+    "test": 14
+  },
+  {
+    "id": 35,
+    "name": "Tropicana-Golden-Grapefruit",
+    "train": 25,
+    "val": 0,
+    "test": 19
+  },
+  {
+    "id": 30,
+    "name": "God-Morgon-Apple-Juice",
+    "train": 19,
+    "val": 5,
+    "test": 19
+  },
+  {
+    "id": 58,
+    "name": "Yoggi-Vanilla-Yoghurt",
+    "train": 20,
+    "val": 5,
+    "test": 18
+  },
+  {
+    "id": 61,
+    "name": "Cabbage",
+    "train": 19,
+    "val": 5,
+    "test": 19
+  },
+  {
+    "id": 17,
+    "name": "Papaya",
+    "train": 21,
+    "val": 0,
+    "test": 21
+  },
+  {
+    "id": 47,
+    "name": "Arla-Sour-Cream",
+    "train": 19,
+    "val": 5,
+    "test": 18
+  },
+  {
+    "id": 37,
+    "name": "Tropicana-Mandarin-Morning",
+    "train": 20,
+    "val": 0,
+    "test": 20
+  },
+  {
+    "id": 76,
+    "name": "Red-Beet",
+    "train": 18,
+    "val": 5,
+    "test": 17
+  },
+  {
+    "id": 73,
+    "name": "Floury-Potato",
+    "train": 18,
+    "val": 5,
+    "test": 16
+  },
+  {
+    "id": 65,
+    "name": "Ginger",
+    "train": 19,
+    "val": 4,
+    "test": 15
+  },
+  {
+    "id": 59,
+    "name": "Asparagus",
+    "train": 16,
+    "val": 5,
+    "test": 14
+  }
+]

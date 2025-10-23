@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import { useRouter } from 'next/router'
 import { useAuth } from '../context/auth'
 import toast from 'react-hot-toast'
+import { supabase } from '../src/lib/supabaseClient'
 
 export default function LoginPage() {
   const router = useRouter()
@@ -14,10 +15,30 @@ export default function LoginPage() {
   const onSubmit = async (e) => {
     e.preventDefault()
     setLoading(true)
-    const res = await login({ email, password })
-    setLoading(false)
-    if (res?.role === 'admin') router.push('/admin/overview')
-    else router.push('/dashboard')
+    try {
+      if (tab === 'register') {
+        const { data, error } = await supabase.auth.signUp({ email, password })
+        if (error) throw error
+        const sessUser = data?.user || data?.session?.user
+        if (data?.session && sessUser) {
+          const role = (sessUser.email || '').toLowerCase() === 'admin@smartbasket.com' ? 'admin' : 'customer'
+          toast.success('Registration successful')
+          if (role === 'admin') router.push('/admin/overview')
+          else router.push('/dashboard')
+        } else {
+          toast.success('Check your email to confirm registration')
+          router.push('/login')
+        }
+      } else {
+        const res = await login({ email, password })
+        if (res?.role === 'admin') router.push('/admin/overview')
+        else router.push('/dashboard')
+      }
+    } catch (err) {
+      toast.error(err?.message || 'Authentication failed')
+    } finally {
+      setLoading(false)
+    }
   }
 
   return (
@@ -31,7 +52,7 @@ export default function LoginPage() {
 
         <div style={{display:'flex', gap:8, margin:'12px 0'}}>
           <button className={`btn`} style={{opacity: tab==='login'?1:.7}} onClick={()=>setTab('login')}>Login</button>
-          <button className={`btn`} style={{opacity: tab==='register'?1:.7}} onClick={()=>{ setTab('register'); toast('Registration demo only') }}>Register</button>
+          <button className={`btn`} style={{opacity: tab==='register'?1:.7}} onClick={()=> setTab('register') }>Register</button>
         </div>
 
         <form onSubmit={onSubmit}>

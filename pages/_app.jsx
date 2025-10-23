@@ -11,13 +11,13 @@ import { useAuth } from '../context/auth'
 export default function App({ Component, pageProps }) {
   const router = useRouter()
   function AuthGate({ children }){
-    const { isAuthenticated } = useAuth()
+    const { isAuthenticated, initializing } = useAuth()
     useEffect(() => {
       const publicPaths = ['/login']
-      if (!isAuthenticated && !publicPaths.includes(router.pathname)) {
+      if (!initializing && !isAuthenticated && !publicPaths.includes(router.pathname)) {
         router.replace('/login')
       }
-    }, [isAuthenticated, router.pathname])
+    }, [isAuthenticated, initializing, router.pathname])
     return children
   }
   return (
